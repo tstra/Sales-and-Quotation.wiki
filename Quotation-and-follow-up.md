@@ -21,4 +21,6 @@ There are the next parameters on the **Set up Project WBS group**: 
  
 * * If the parameter is set to Yes, then a Task will be created automatically with the same name as the project. This parameter can be used if you do not want estimates on the root tasks (project level), meaning only on task levels. Also, when a user changes projects, then the focus will be on the first task. 
  
-* * If the checkbox is set to NO, so when a user changes projects, then the focus will be on the root task. 
+* * If the checkbox is set to NO, so when a user changes projects, then the focus will be on the root task.
+ 
+![Picture 1](https://github.com/tstra/PP-documents/blob/master/Feature%202274%20pic%201.png)
