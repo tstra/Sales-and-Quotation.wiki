@@ -1,6 +1,6 @@
-The Project WBS form helps to create the Work breakdown structure (WBS) (task and their estimates) for the project and its subprojects on the stage of the Project quotation (it is not possible to create subprojects and their WBS on the standard WBS form). 
+The Project WBS form helps to create the Work breakdown structure (WBS) (task and their estimates) for the project and its subprojects on the stage of the Project quotation (it is not possible to create subprojects and their WBS on the standard WBS form).
 
-## Project WBS parameters 
+# Project WBS parameters 
  
 A user can setup behavior of the Project WBS functionality on the **Project management and accounting parameters form**. 
 
